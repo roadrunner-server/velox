@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.3.0](https://github.com/roadrunner-server/velox/compare/v3.2.0...v3.3.0) (2026-12-01)
+
+
+### Miscellaneous Chores
+
+* **release:** prepare v3.3.0 release ([e1182ab](https://github.com/roadrunner-server/velox/commit/e1182ab9146e504bcda72f9f9d451db9279b7683))
+
 ## 3.2.0 (2026-11-27)
 
 ### 🎯 Core
