@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.3.0 (2026-12-01)
+
+### 🎯 Core
+
+- ✨ **Sample Velox image**: Update `Dockerfile_sample` from `velox:3.0.1` to `velox:3.2.0`. See [PR #382](https://github.com/roadrunner-server/velox/pull/382).
+- ✨ **Documentation**: Update the release archive, Docker tag, minor tag (`3.3`), and RoadRunner `ref` examples in `README.md` for `v3.3.0`. See [commit `e1182ab`](https://github.com/roadrunner-server/velox/commit/e1182ab9146e504bcda72f9f9d451db9279b7683).
+
 ## 3.2.0 (2026-11-27)
 
 ### 🎯 Core
