@@ -150,6 +150,10 @@ module_name = "github.com/roadrunner-server/proxy_ip_parser/v6"
 tag = "latest"
 module_name = "github.com/roadrunner-server/rate-limiter/v6"
 
+[plugins.jwt]
+tag = "latest"
+module_name = "github.com/roadrunner-server/jwt/v6"
+
 [plugins.otel]
 tag = "latest"
 module_name = "github.com/roadrunner-server/otel/v6"
