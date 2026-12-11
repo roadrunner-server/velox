@@ -1,11 +1,13 @@
 # Changelog
 
-## [3.4.0](https://github.com/roadrunner-server/velox/compare/v3.3.0...v3.4.0) (2026-12-11)
+## 3.4.0 (2026-12-11)
 
+### 🎯 Core
 
-### Features
-
-* add jwt plugin to velox.toml ([#385](https://github.com/roadrunner-server/velox/issues/385)) ([112c474](https://github.com/roadrunner-server/velox/commit/112c474479a686c078d5437a4548877522b2c702))
+- ✨ **JWT middleware plugin**: Add `jwt/v6` (`github.com/roadrunner-server/jwt/v6`) to the sample `velox.toml`. See [PR #385](https://github.com/roadrunner-server/velox/pull/385).
+- ✨ **Sample Velox image**: Update `Dockerfile_sample` from `velox:3.2.0` to `velox:3.3.0`. See [PR #384](https://github.com/roadrunner-server/velox/pull/384).
+- ✨ **Documentation**: Update the release archive, Docker tag, minor tag (`3.4`), and RoadRunner `ref` examples in `README.md` for `v3.4.0`, and clarify the optional `tcp` listing in `velox.toml`. See [PR #387](https://github.com/roadrunner-server/velox/pull/387).
+- 📦 **Dependencies**: Update the Go toolchain in `go.mod` to `go1.27.5`, `github.com/spf13/afero` to `v1.16.1`, and `golang.org/x/sys` to `v0.51.0`. See [commit `a584271`](https://github.com/roadrunner-server/velox/commit/a584271f7599e442cc1f24815fb8f6a34b2599e8).
 
 ## 3.3.0 (2026-12-01)
 
