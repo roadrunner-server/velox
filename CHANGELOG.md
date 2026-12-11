@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.4.0](https://github.com/roadrunner-server/velox/compare/v3.3.0...v3.4.0) (2026-12-11)
+
+
+### Features
+
+* add jwt plugin to velox.toml ([#385](https://github.com/roadrunner-server/velox/issues/385)) ([112c474](https://github.com/roadrunner-server/velox/commit/112c474479a686c078d5437a4548877522b2c702))
+
 ## 3.3.0 (2026-12-01)
 
 ### 🎯 Core
