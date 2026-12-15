@@ -1,12 +1,13 @@
 # Changelog
 
-## [3.5.0](https://github.com/roadrunner-server/velox/compare/v3.4.0...v3.5.0) (2026-12-15)
+## 3.5.0 (2026-12-15)
 
+### 🎯 Core
 
-### Features
-
-* add AMQP 1.0 and replace gzip and zstd with compression in velox.toml ([3379b51](https://github.com/roadrunner-server/velox/commit/3379b51115ee241ecc6a80c12dc4b0882c9ff814))
-* include AMQP 1.0 and unified HTTP compression in velox.toml ([ffecba9](https://github.com/roadrunner-server/velox/commit/ffecba98fe2ee8cf9fef866c2bcc79ec3c3eb5eb))
+- ✨ The full `velox.toml` sample includes the **AMQP 1.0 Jobs driver**. Use [`amqp1`](https://github.com/roadrunner-server/amqp1) for AMQP 1.0. Keep `amqp` for AMQP 0.9.1. See [PR #390](https://github.com/roadrunner-server/velox/pull/390).
+- ⚠️ For **HTTP compression**, replace `[plugins.gzip]` and `[plugins.zstd]` with [`[plugins.compression]`](https://github.com/roadrunner-server/velox/blob/ffecba98fe2ee8cf9fef866c2bcc79ec3c3eb5eb/velox.toml). Use one `compression` entry in `http.middleware` for Zstandard, Brotli and gzip. See the [configuration guide](https://github.com/roadrunner-server/compression#configuration).
+- 📦 The **build examples** use the v3.5.0 archive, image and RoadRunner source tag. `Dockerfile_sample` uses the Velox v3.4.0 builder. See [PR #388](https://github.com/roadrunner-server/velox/pull/388) and [PR #390](https://github.com/roadrunner-server/velox/pull/390).
+- 📦 The **Go dependencies** include `golang.org/x/mod` `v0.44.0` and `golang.org/x/text` `v0.45.0`. See [commit `8ba474b`](https://github.com/roadrunner-server/velox/commit/8ba474b8391d96747090b11bd2fdd97477fb47a8).
 
 ## 3.4.0 (2026-12-11)
 
