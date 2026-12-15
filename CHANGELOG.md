@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.5.0](https://github.com/roadrunner-server/velox/compare/v3.4.0...v3.5.0) (2026-12-15)
+
+
+### Features
+
+* add AMQP 1.0 and replace gzip and zstd with compression in velox.toml ([3379b51](https://github.com/roadrunner-server/velox/commit/3379b51115ee241ecc6a80c12dc4b0882c9ff814))
+* include AMQP 1.0 and unified HTTP compression in velox.toml ([ffecba9](https://github.com/roadrunner-server/velox/commit/ffecba98fe2ee8cf9fef866c2bcc79ec3c3eb5eb))
+
 ## 3.4.0 (2026-12-11)
 
 ### 🎯 Core
