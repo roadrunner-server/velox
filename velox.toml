@@ -114,10 +114,6 @@ module_name = "github.com/roadrunner-server/nsq/v6"
 tag = "latest"
 module_name = "github.com/roadrunner-server/http/v6"
 
-[plugins.tcp]
-tag = "latest"
-module_name = "github.com/roadrunner-server/tcp/v6"
-
 [plugins.static]
 tag = "latest"
 module_name = "github.com/roadrunner-server/static/v6"
