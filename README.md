@@ -101,7 +101,7 @@ tag = "latest"
 module_name = "github.com/roadrunner-server/http/v6"
 ```
 
-The `velox.toml` shipped in this repository is the full sample: it lists every plugin that RoadRunner `master` registers, plus the optional `tcp` plugin.
+The `velox.toml` shipped in this repository is the full sample: it lists every plugin that RoadRunner `master` registers.
 
 ## Configuration reference
 
